@@ -1,0 +1,10 @@
+{
+  "description": "A polished corporate AI chatbot helps customers find company, product, and support information through helpful conversations in a professional, easy-to-use interface.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
