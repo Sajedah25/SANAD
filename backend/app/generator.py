@@ -12,7 +12,7 @@ from app.retriever import retrieve
 load_dotenv()
 
 MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
-MIN_SCORE = 0.75  # حد مؤقت من أرقام الاختبار
+MIN_SCORE = 0.60  # حد مؤقت من أرقام الاختبار
 
 SCHEMA = {
     "type": "OBJECT",
